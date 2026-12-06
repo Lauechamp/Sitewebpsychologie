@@ -26,8 +26,6 @@ export const metadata: Metadata = {
     card: 'summary',
     title: 'Dre Laurence Champagne, psychologue',
   },
-  description:
-    "Psychologue en pratique privée au Québec. Un espace d'écoute bienveillant et confidentiel. Prise de rendez-vous en ligne sécurisée.",
   generator: 'v0.app',
   icons: {
     icon: [
