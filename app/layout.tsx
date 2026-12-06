@@ -16,7 +16,16 @@ const sans = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Psychologue en pratique privée | Québec',
+  title: 'Dre Laurence Champagne, psychologue',
+  openGraph: {
+    title: 'Dre Laurence Champagne, psychologue',
+    locale: 'fr_CA',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Dre Laurence Champagne, psychologue',
+  },
   description:
     "Psychologue en pratique privée au Québec. Un espace d'écoute bienveillant et confidentiel. Prise de rendez-vous en ligne sécurisée.",
   generator: 'v0.app',
