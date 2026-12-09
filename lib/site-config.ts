@@ -19,9 +19,7 @@ const consultationBody = `Bonjour,
 
 Je souhaite faire une demande de consultation. Voici mes informations :
 
-Mon nom :
-
-Nom de l'adolescent (si la demande est pour votre enfant) :
+Mon nom ou nom de l'adolescent (si la demande est pour votre enfant) :
 
 Âge de la personne pour qui la demande est effectuée :
 
@@ -30,6 +28,8 @@ Motif de consultation :
 Numéro de téléphone :
 
 Disponibilités :
+
+Type de suivi souhaité (téléconsultation ou en présence) :
 
 Référé par qui (facultatif) :
 
